@@ -1,6 +1,6 @@
 // ✏️ Para agregar contenido nuevo: copia el archivo a /public/media y añade un objeto en `media` y/o `products`.
-export const PHONE = '593985666278';
-export const PHONE_LABEL = '+593 98 566 6278';
+export const PHONE = '573028405586';
+export const PHONE_LABEL = '+57 302 840 5586';
 export const wa = (msg: string) => `https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`;
 export const GENERAL_MSG = '¡Hola, Ramón! 👋 Acabo de visitar tu página Bienestar con Ramón y me gustaría conocer más sobre los productos Atomy, sus precios y cómo puedo adquirirlos.';
 export const EMPRENDE_MSG = '¡Hola, Ramón! 👋 Vi tu página y me interesa conocer cómo funciona el emprendimiento con Atomy. ¿Podrías compartir más información?';
